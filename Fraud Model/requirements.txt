@@ -1,0 +1,57 @@
+# Core UI/Analytics
+streamlit>=1.25.0
+streamlit-echarts>=0.4.0
+plotly>=5.10.0
+
+# Data processing
+pandas>=1.5.0
+numpy>=1.21.0
+
+# ML/Scikit/Outlier Detection
+scikit-learn>=1.0.2
+xgboost>=1.6.1
+
+# PyTorch (for edge models, deep learning)
+torch>=2.0.0
+torchvision
+
+# For ag-grid advanced tables (optional, nice-to-have)
+streamlit-aggrid>=0.3.3
+
+# Real-time & Ops
+kafka-python>=2.0.2
+
+# Emailing/SMTP
+secure-smtplib   # (built-in for most, but specify for Streamlit Cloud compatibility)
+yagmail          # (Optional: modern, easier Gmail SMTP if needed)
+
+# For feedback storage or exported reporting
+openpyxl         # Excel export (if you want the option)
+pyarrow          # Parquet data support (future-proof)
+
+# For datetime operations
+python-dateutil
+
+# General
+joblib
+matplotlib        # For fallback charts
+seaborn           # For quick EDA if needed
+
+# Optional advanced dependencies; remove if not needed
+# altair           # Uncomment if using Altair charts
+# pydeck           # Uncomment if using map/geo charts
+Faker>=19.0.0
+tqdm>=4.0.0
+pandas
+numpy
+scikit-learn
+joblib
+xgboost
+torch
+torch-geometric
+kafka-python
+matplotlib
+seaborn
+email-validator
+# Optional, for dashboards or further analysis
+plotly

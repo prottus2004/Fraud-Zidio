@@ -1,0 +1,2 @@
+auc,precision,recall,f1score,accuracy,fp,fn
+0.9017,0.0758,0.7232,0.1372,0.9546,1762216,55324
